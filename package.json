@@ -1,0 +1,23 @@
+{
+  "name": "otx-tizenbrew",
+  "appName": "OpenTubeX",
+  "version": "1.0.0",
+  "description": "OpenTubeX (self-hosted) on Samsung Tizen TVs: spatial navigation, 10-foot scaling, first-run wizard auto-dismiss",
+  "packageType": "mods",
+  "websiteURL": "https://guavojellyfin.duckdns.org:8468/?v=37",
+  "main": "otx-mod.js",
+  "keys": [
+    "MediaPlayPause",
+    "MediaPlay",
+    "MediaPause",
+    "MediaStop",
+    "MediaRewind",
+    "MediaFastForward"
+  ],
+  "evaluateScriptOnDocumentStart": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GusQTC/otx-tizenbrew"
+  }
+}
